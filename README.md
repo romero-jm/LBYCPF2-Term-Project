@@ -80,11 +80,11 @@ You set the inputs yourself with mouse clicks in the Vivado simulator and advanc
 
 **Move 1: Set an input.** Right-click the signal name in the waveform, choose **Force Constant**, type the value, and click **OK**. The signal keeps that value until you force it again.
 
-**Move 2: Advance one clock cycle.** In the simulator toolbar, find the **Run for** box (a number and a unit next to a play button). Set it to `10` and `ns` once. Every click on that play button now moves the simulation forward by exactly one clock cycle.
+**Move 2: Advance one clock cycle.** In the simulator toolbar, find the **Run for** box (a number and a unit next to a play button). Set it to `1` and `us` once. Every click on that play button now moves the simulation forward by exactly one clock cycle.
 
 ### C. Start the clock and reset the system
 
-1. Right-click `clk` and choose **Force Clock**. Set **Period** to `10 ns` and leave the rest as it is (leading edge value 1, trailing edge value 0, duty cycle 50%). Click **OK**.
+1. Right-click `clk` and choose **Force Clock**. Set **Period** to `1 us` and leave the rest as it is (leading edge value 1, trailing edge value 0, duty cycle 50%). Click **OK**.
 2. Force Constant: `rst` = `1`, `enter` = `0`, `digit` = `0`.
 3. Click **Run for** twice (two clock cycles with reset held).
 4. Force Constant: `rst` = `0`.
