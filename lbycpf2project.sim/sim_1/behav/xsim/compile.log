@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/jmrom/lbycpf2project/lbycpf2project.srcs/sources_1/new/attempt_counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module attempt_counter
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/jmrom/lbycpf2project/lbycpf2project.srcs/sources_1/new/digit_reg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digit_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/jmrom/lbycpf2project/lbycpf2project.srcs/sources_1/new/lock_fsm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lock_fsm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/jmrom/lbycpf2project/lbycpf2project.srcs/sources_1/new/top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/jmrom/lbycpf2project/lbycpf2project.srcs/sim_1/new/tb_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top

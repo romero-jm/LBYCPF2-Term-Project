@@ -1,0 +1,46 @@
+Time resolution is 1 ps
+PASS: T1  after reset: everything off
+PASS: T2  correct code unlocks
+PASS: T3  unlocked ignores more input
+PASS: T4a reset from unlocked clears output
+PASS: T4b correct code works after reset
+PASS: T5a one wrong code: not locked, attempts=1
+PASS: T5b correct after one wrong: unlocks
+PASS: T6a first wrong: attempts=1
+PASS: T6b second wrong: attempts=2, not locked
+PASS: T6c correct on 3rd try: unlocks
+PASS: T7a after two wrong: still not locked
+PASS: T7b three wrong: LOCKED
+PASS: T8a locked ignores correct code
+PASS: T8b locked ignores wrong code (no recount)
+PASS: T9a reset from locked clears everything
+PASS: T9b correct code works after lockout reset
+PASS: T10a two digits only: no result yet
+PASS: T10b remaining digits complete the code
+PASS: T11a reset mid-entry
+PASS: T11b partial code was cleared by reset
+PASS: T12a wrong 1st digit
+PASS: T12b wrong 2nd digit
+PASS: T12c wrong 3rd digit
+PASS: T12d wrong 4th digit
+PASS: T13a reversed code
+PASS: T13b first two digits swapped
+PASS: T14a all zeros (0000)
+PASS: T14b all nines (9999)
+PASS: T14c repeated digit (1111)
+PASS: T15a two wrong before reset
+PASS: T15b reset clears attempts
+PASS: T15c two more wrong: still not locked
+PASS: T15d correct code still unlocks
+PASS: T16a digit changes without enter ignored
+PASS: T16b correct code still works
+PASS: T17a back-to-back correct code
+PASS: T17b back-to-back wrong code
+PASS: T18 5th and 6th digit ignored
+PASS: T19a three different wrong codes: LOCKED
+PASS: T19b recover after lockout
+--------------------------------------------
+TOTAL: 40 passed, 0 failed
+ALL TESTS PASSED
+--------------------------------------------
+$finish called at time : 6110 ns : File "C:/Users/jmrom/lbycpf2project/lbycpf2project.srcs/sim_1/new/tb_top.v" Line 298
